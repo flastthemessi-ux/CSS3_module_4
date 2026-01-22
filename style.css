@@ -1,0 +1,97 @@
+/* ========== Base styles ========== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #003366;
+    padding: 20px;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+}
+
+/* ========== Skip link ========== */
+.skip-link {
+    position: absolute;
+    left: -999px;
+}
+
+.skip-link:focus {
+    left: 10px;
+    top: 10px;
+    background-color: black;
+    color: white;
+    padding: 8px;
+    text-decoration: none;
+}
+
+/* ========== Navigation (Flex) ========== */
+.nav-flex {
+    display: flex;
+    justify-content: space-around;
+    background-color: #005599;
+    padding: 10px;
+}
+
+.nav-flex a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+}
+
+.nav-flex a:hover {
+    background-color: #003366;
+    transition: background-color 0.3s;
+}
+
+/* ========== Images (Box Model) ========== */
+img {
+    border: 3px solid #003366;
+    padding: 5px;
+    border-radius: 10px;
+    max-width: 100%;
+}
+
+/* ========== Grid Gallery ========== */
+.grid-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+/* nth-child example */
+.grid-gallery img:nth-child(even) {
+    border-radius: 30px;
+}
+
+/* ========== Flex Images ========== */
+.flex-images {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+/* Hover effect on images */
+.flex-images img:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s;
+}
+
+/* ========== Main & Footer ========== */
+main {
+    padding: 20px;
+}
+
+footer {
+    background-color: #003366;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
